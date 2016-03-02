@@ -11,6 +11,7 @@
 **调用流程**
 
    只要用户按照规范拼装一个正确的URL，通过HTTP请求到考拉，就能够拿到用户自己需要的数据。调用原理示意图如下：
+
 ![](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/blob/master/doc/pic/call-api.png)
 
 
