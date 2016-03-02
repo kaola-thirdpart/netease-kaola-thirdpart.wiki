@@ -27,3 +27,27 @@
 
 **系统参数：**
 
+  名称         | 类型    | 是否必须  | 描述 
+  -----       | ------ | -------- | ---
+ timestamp    | string |   Y	  |  时间戳，格式为yyyy-mm-dd HH:mm:ss，例如：2013-05-06 13:52:03。考拉API服务端允许客户端请求时间误差为6分钟。
+ app_key      | string |   Y	  |  分配给应用的AppKey ，创建应用时可获得 
+  v	      | string |   Y	  |  API协议版本，可选值:1.0。 
+ sign	      | string |   Y	  |  对 API 调用参数（除sign外）进行 md5 加密获得。获取方法参考如下1.4.1 
+ sign_method  |	string |   Y   	  |  参数的加密方法选择，可选值是：md5 
+
+**签名sign：**
+
+调用API 时需要对请求参数进行签名验证，TOP服务器也会对该请求参数进行验证是否合法的。方法如下：
+
+1.	根据参数名称（除签名和图片）将所有请求参数按照字母先后顺序排序:key + value .... key + value例如：将foo=1,bar=2,baz=3 排序为bar=2,baz=3,foo=1，参数名和参数值链接后，得到拼装字符串bar2baz3foo1
+
+2.	系统同时支持MD5加密方式:
+md5：将secretKey 拼接到参数字符串头、尾进行md5加密后，再转化成大写，格式是：byte2hex(md5(secretKeykey1value1key2value2...secretKey))
+注：hex为自定义方法，JAVA中MD5是对字节数组加密，加密结果是16字节，我们需要的是32位的大写字符串，图片参数不用加入签名中测
+
+**签名Api使用说明：**
+
+考拉提供签名生成api，Api地址:http://mvn.hz.netease.com/artifactory/webapp/browserepo.html?pathId=libs-releases%3Acom%2Fnetease%2Fhaitao%2Fhaitao-thirdpart-sdk%2F1.0.0%2Fhaitao-thirdpart-sdk-1.0.0.jar
+
+调用APIUtil createSign(String secretKey, TreeMap<String, String> parameterMap)即可生成签名。
+
