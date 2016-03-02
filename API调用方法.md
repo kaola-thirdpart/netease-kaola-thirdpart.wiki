@@ -46,7 +46,7 @@ md5：将secretKey 拼接到参数字符串头、尾进行md5加密后，再转�
 考拉提供签名生成api，[API工具包](http://mvn.hz.netease.com/artifactory/webapp/browserepo.html?pathId=libs-releases%3Acom%2Fnetease%2Fhaitao%2Fhaitao-thirdpart-sdk%2F1.0.0%2Fhaitao-thirdpart-sdk-1.0.0.jar  )  
 调用APIUtil createSign(String secretKey, TreeMap<String, String> parameterMap)即可生成签名。
 
-**签名参数：  **
+**签名参数：**  
 
 名称         |	类型    | 描述	   |  
  -----       | ------    | -------- | 
@@ -57,7 +57,7 @@ parameterMap |	TreeMap | url中的参数排序生成的treemap
 SecretKey : 3cf1a3ed8556444bbd1fbd8b9381c8bb  
 parameterMap : {app_key=0dd1a2b29d6e4bfebce479450889b4b2, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
 			
-**签名返回值： ** 
+**签名返回值：**   
 1）参数校验错误返回response code 403以及以下错误描述
 
 错误描述 |	类型 |   描述
