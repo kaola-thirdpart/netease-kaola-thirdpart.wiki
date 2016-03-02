@@ -53,9 +53,13 @@ md5：将secretKey 拼接到参数字符串头、尾进行md5加密后，再转�
 
 签名参数：
 
-名称         |	类型    | 描述	   |  示例
- -----       | ------    | -------- |  ---
-secretKey    |	string	| 考拉提供的secretKey | 3cf1a3ed8556444bbd1fbd8b9381c8bb
-parameterMap |	TreeMap | url中的参数排序生成的treemap |	{app_key=0dd1a2b29d6e4bfebce479450889b4b2, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
+名称         |	类型    | 描述	   |  
+ -----       | ------    | -------- | 
+secretKey    |	string	| 考拉提供的secretKey 
+parameterMap |	TreeMap | url中的参数排序生成的treemap 
+
+签名示例：
+SecretKey : 3cf1a3ed8556444bbd1fbd8b9381c8bb
+parameterMap : {app_key=0dd1a2b29d6e4bfebce479450889b4b2, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
 			
 
