@@ -18,11 +18,9 @@
 **调用URL：**
 
   调用入口即调用接口（API）的请求访问该地址。
-其中正式环境对应考拉线上数据，沙箱则是对应沙箱数据，两者分开，相应的对应的AppKey、AppSecret 等参数也各自不同。沙箱环境测试使用沙箱环境的入口网关、AppKey、AppSecret及沙箱的测试账号等；正式环境测试则直接用正式环境的入口网关、AppKey、AppSecret及正式账号。
-
-  正式环境：http://thirdpart.kaola.com/api/${接口地址}
-
-  沙箱环境：http://223.252.220.85/api/${接口地址}
+其中正式环境对应考拉线上数据，沙箱则是对应沙箱数据，两者分开，相应的对应的AppKey、AppSecret 等参数也各自不同。沙箱环境测试使用沙箱环境的入口网关、AppKey、AppSecret及沙箱的测试账号等；正式环境测试则直接用正式环境的入口网关、AppKey、AppSecret及正式账号。   
+正式环境：http://thirdpart.kaola.com/api/${接口地址}  
+沙箱环境：http://223.252.220.85/api/${接口地址}
 
 
 **系统参数：**
@@ -35,7 +33,7 @@
  sign	      | string |   Y	  |  对 API 调用参数（除sign外）进行 md5 加密获得。获取方法参考如下1.4.1 
  sign_method  |	string |   Y   	  |  参数的加密方法选择，可选值是：md5 
 
-**签名sign：**
+**签名Api使用说明：**
 
 调用API 时需要对请求参数进行签名验证，TOP服务器也会对该请求参数进行验证是否合法的。方法如下：
 
@@ -44,22 +42,31 @@
 2.	系统同时支持MD5加密方式:
 md5：将secretKey 拼接到参数字符串头、尾进行md5加密后，再转化成大写，格式是：byte2hex(md5(secretKeykey1value1key2value2...secretKey))
 注：hex为自定义方法，JAVA中MD5是对字节数组加密，加密结果是16字节，我们需要的是32位的大写字符串，图片参数不用加入签名中测
-
-签名Api使用说明：
-
-考拉提供签名生成api，Api地址:http://mvn.hz.netease.com/artifactory/webapp/browserepo.html?pathId=libs-releases%3Acom%2Fnetease%2Fhaitao%2Fhaitao-thirdpart-sdk%2F1.0.0%2Fhaitao-thirdpart-sdk-1.0.0.jar
-
+  
+考拉提供签名生成api，Api地址:  
+  http://mvn.hz.netease.com/artifactory/webapp/browserepo.html?pathId=libs-releases%3Acom%2Fnetease%2Fhaitao%2Fhaitao-thirdpart-sdk%2F1.0.0%2Fhaitao-thirdpart-sdk-1.0.0.jar  
 调用APIUtil createSign(String secretKey, TreeMap<String, String> parameterMap)即可生成签名。
 
-签名参数：
+签名参数：  
 
 名称         |	类型    | 描述	   |  
  -----       | ------    | -------- | 
 secretKey    |	string	| 考拉提供的secretKey 
 parameterMap |	TreeMap | url中的参数排序生成的treemap 
 
-签名示例：
-SecretKey : 3cf1a3ed8556444bbd1fbd8b9381c8bb
+签名示例:  
+SecretKey : 3cf1a3ed8556444bbd1fbd8b9381c8bb  
 parameterMap : {app_key=0dd1a2b29d6e4bfebce479450889b4b2, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
 			
+签名返回值：  
+1）参数校验错误返回response code 403以及以下错误描述
 
+错误描述 |	类型 |   描述
+  -----       | ------ | -------- 
+timestamp incorrect	| string   |	 timestamp参数不正确
+app_key incorrect	| string   |	app_key参数不正确
+v incorrect	        | string   |	v参数不正确
+sign_method incorrect	| string   |	sign_method参数不正确
+sign incorrect	        | string   |	sign参数不正确
+
+2）参数校验成功则返回接口查询结果
