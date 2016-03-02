@@ -45,9 +45,17 @@
 md5：将secretKey 拼接到参数字符串头、尾进行md5加密后，再转化成大写，格式是：byte2hex(md5(secretKeykey1value1key2value2...secretKey))
 注：hex为自定义方法，JAVA中MD5是对字节数组加密，加密结果是16字节，我们需要的是32位的大写字符串，图片参数不用加入签名中测
 
-**签名Api使用说明：**
+签名Api使用说明：
 
 考拉提供签名生成api，Api地址:http://mvn.hz.netease.com/artifactory/webapp/browserepo.html?pathId=libs-releases%3Acom%2Fnetease%2Fhaitao%2Fhaitao-thirdpart-sdk%2F1.0.0%2Fhaitao-thirdpart-sdk-1.0.0.jar
 
 调用APIUtil createSign(String secretKey, TreeMap<String, String> parameterMap)即可生成签名。
+
+签名参数：
+
+名称         |	类型    | 描述	   |  示例
+ -----       | ------    | -------- |  ---
+secretKey    |	string	| 考拉提供的secretKey | 3cf1a3ed8556444bbd1fbd8b9381c8bb
+parameterMap |	TreeMap | url中的参数排序生成的treemap |	{app_key=0dd1a2b29d6e4bfebce479450889b4b2, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
+			
 
