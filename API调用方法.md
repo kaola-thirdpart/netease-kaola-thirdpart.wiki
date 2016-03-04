@@ -4,6 +4,10 @@
 4. 系统参数
 5. 签名Api使用说明
 
+**权限申请：**
+申请测试环境和正式环境内容，每个渠道商申请自己的Appkey和AppSecret。  
+技术申请人： 肖凡 hzxiaofan@corp.netease.com， 林进固 hzlinjingu@corp.netease.com， 赵龙 hzzhaolong@corp.netease.com
+
 **调用介绍：**
 
   开放平台（TOP）API 调用为HTTP 方式，开发者可以按一定格式拼装HTTP请求进行API 调用。
@@ -52,8 +56,8 @@ secretKey    |	string	| 考拉提供的secretKey
 parameterMap |	TreeMap | url中的参数排序生成的treemap 
 
 签名示例:  
-SecretKey : 3cf1a3ed8556444bbd1fbd8b9381c8bb  
-parameterMap : {app_key=0dd1a2b29d6e4bfebce479450889b4b2, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
+SecretKey : 3cf1a3ed8**** 
+parameterMap : {app_key=0dd1a2b****, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
 			
 **签名返回值：**   
 1）参数校验错误返回response code 403以及以下错误描述
