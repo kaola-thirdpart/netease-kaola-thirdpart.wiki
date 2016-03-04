@@ -7,8 +7,8 @@
 **权限申请：**
 申请测试环境和正式环境内容，每个渠道商申请自己的Appkey和AppSecret。  
 技术申请人：    <pre>
-  肖凡 hzxiaofan@corp.netease.com
   林进固 hzlinjingu@corp.netease.com
+  肖凡 hzxiaofan@corp.netease.com
   赵龙 hzzhaolong@corp.netease.com
 </pre>
 
