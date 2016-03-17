@@ -22,7 +22,7 @@ app_key     | String  |	是	| 考拉分发的appKey   |
 sign        | String  |	是      | 签名              |	
 
 **请求示例：**   
-待补充
+正常传入参数即可。
 
 **正常响应示例：**   
 <pre>
