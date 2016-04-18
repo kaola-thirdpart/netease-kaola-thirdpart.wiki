@@ -13,7 +13,7 @@
 5. 使用查询订单状态接口查看订单情况，如是否支付成功，是否发货等信息。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)    
 
 <br><br>
-  渠道商需要改造点： [实名认证提供身份证正反面渠道商需要改造点  ](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%BA%AB%E4%BB%BD%E8%AF%81%E6%AD%A3%E5%8F%8D%E9%9D%A2%E6%94%B9%E9%80%A0%E7%82%B9) 
+  渠道商需要改造点： [实名认证提供身份证正反面渠道商需要改造点  ](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%BA%AB%E4%BB%BD%E8%AF%81%E6%AD%A3%E5%8F%8D%E9%9D%A2%E6%94%B9%E9%80%A0%E7%82%B9)     
 **接口版本变更历史：** [变更详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2)    
 **最近变更上线时间**：2016-04-18  
 
