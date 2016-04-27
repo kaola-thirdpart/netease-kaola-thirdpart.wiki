@@ -79,6 +79,7 @@ sign incorrect	        | string   |	sign参数不正确
 JAVA代码调用示例：
 <pre>
   xxx的地方需要替换参数
+
   public static void main(String[] args) throws JSONException {
         String url = "http://xxx/api/queryAllGoodsId";
         HttpPost httpRequst = new HttpPost(url);// 创建HttpPost对象
