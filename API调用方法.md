@@ -115,13 +115,13 @@ JAVA代码调用示例：
             System.out.println("[Thirdpart CallAPIDemo][result] " + result);
 
         } catch (UnsupportedEncodingException e) {
-            System.out.printlnr("[Thirdpart Order][result] ", e);
+            System.out.println("[Thirdpart Order][result] "+ e);
         } catch (ClientProtocolException e) {
-           System.out.println("[[Thirdpart Order][result] ", e);
+            System.out.println("[[Thirdpart Order][result] "+ e);
         } catch (IOException e) {
-            System.out.println("[[Thirdpart Order][result] ", e);
+            System.out.println("[[Thirdpart Order][result] "+ e);
         } catch (Exception e) {
-            System.out.println("[[Thirdpart Order][result] ", e);
+            System.out.println("[[Thirdpart Order][result] "+ e);
         }
     }
 </pre>
