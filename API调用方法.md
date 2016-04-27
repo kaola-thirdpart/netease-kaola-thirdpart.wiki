@@ -75,3 +75,52 @@ sign_method incorrect	| string   |	sign_method参数不正确
 sign incorrect	        | string   |	sign参数不正确
 
 2）参数校验成功则返回接口查询结果
+
+JAVA代码调用示例：
+<pre>
+  public static void main(String[] args) throws JSONException {
+        String url = "http://xxx/api/queryAllGoodsId";
+        HttpPost httpRequst = new HttpPost(url);// 创建HttpPost对象
+
+        long time = System.currentTimeMillis();
+        String source = "xxx";
+        String sign_method = "md5";
+        String appKey = "xxx";
+        String appSecret = "xxxx";
+
+        TreeMap<String, String> parameterMap = new TreeMap<String, String>();
+        parameterMap.put("timestamp", new Timestamp(time).toString());
+        parameterMap.put("v", "1.0");
+        parameterMap.put("sign_method", sign_method);
+        parameterMap.put("app_key", appKey);
+        parameterMap.put("channelId", source);
+
+        String sign = APIUtil.createSign(appSecret, parameterMap);
+        List<NameValuePair> params = new ArrayList<NameValuePair>();
+        params.add(new BasicNameValuePair("timestamp", new Timestamp(time).toString()));
+        params.add(new BasicNameValuePair("v", "1.0"));
+        params.add(new BasicNameValuePair("sign_method", sign_method));
+        params.add(new BasicNameValuePair("app_key", appKey));
+        params.add(new BasicNameValuePair("sign", sign));
+        params.add(new BasicNameValuePair("channelId", source));
+
+        try {
+            httpRequst.setEntity(new UrlEncodedFormEntity(params, "UTF-8"));
+            CloseableHttpClient httpclient = HttpClients.createDefault();
+            CloseableHttpResponse httpResponse = httpclient.execute(httpRequst);
+            System.out.println(httpResponse.getStatusLine().getStatusCode());
+            HttpEntity httpEntity = httpResponse.getEntity();
+            String result = EntityUtils.toString(httpEntity);// 取出应答字符串
+            System.out.println("[Thirdpart CallAPIDemo][result] " + result);
+
+        } catch (UnsupportedEncodingException e) {
+            System.out.printlnr("[Thirdpart Order][result] ", e);
+        } catch (ClientProtocolException e) {
+           System.out.println("[[Thirdpart Order][result] ", e);
+        } catch (IOException e) {
+            System.out.println("[[Thirdpart Order][result] ", e);
+        } catch (Exception e) {
+            System.out.println("[[Thirdpart Order][result] ", e);
+        }
+    }
+</pre>
