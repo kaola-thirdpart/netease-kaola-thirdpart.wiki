@@ -27,8 +27,8 @@ sign        | String  |	是      | 签名              |
 **正常响应示例：**   
 <pre>
 {“recCode”： 200，“recMeg” :“同步成功”， “goodsInfo” : [
-     "369498-4ac07b52cf3a55e6a84a9e15c624b2da",
-     "5246-ecc4090b639c47f89b453980923afb8e"
+     "369498-4ac07b52cf3a55e6a84a9e15c624b2da",  -- skuid
+     "5246-ecc4090b639c47f89b453980923afb8e"     -- skuid
      ]
 }  
 </pre>
