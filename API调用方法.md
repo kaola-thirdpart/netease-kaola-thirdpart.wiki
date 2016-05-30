@@ -73,8 +73,16 @@ app_key incorrect	| string   |	app_key参数不正确
 v incorrect	        | string   |	v参数不正确
 sign_method incorrect	| string   |	sign_method参数不正确
 sign incorrect	        | string   |	sign参数不正确
+channelId or source incorrect| string   |    渠道商ID与appkey不匹配
 
-2）参数校验成功则返回接口查询结果
+2）新增错误返回码response code 503以及以下错误描述
+
+错误描述 |	类型 |   描述
+  -----       | ------ | -------- 
+Service unavailable	| string   |	 服务降级不可用
+
+
+3）参数校验成功则返回接口查询结果
 
 JAVA代码调用示例：
 <pre>
