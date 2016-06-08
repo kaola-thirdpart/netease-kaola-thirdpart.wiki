@@ -264,3 +264,64 @@ public static string getSignature(IDictionary<string, string> parameters, string
 
 
 </pre>
+
+
+PHP代码调用示例：
+<pre>
+  xxx的地方需要替换参数
+class Demo {
+       function stock_index(){
+            $Api_list = $this->config->item('kaola’);
+            $app_key = $Api_list['appkey'];
+            $app_secret = $Api_list['appsecret'];
+            $channel_id = $Api_list['channel_id'];
+            $timestamp = (string)date('Y-m-d H:i:s', time());
+            $header = [];
+            $params = [
+                'app_key' => $app_key,
+                'channelId' => $channel_id,
+                'sign_method' => 'md5',
+                'timestamp' => $timestamp,
+                'v' => '1.0',
+                'skuId' => "1632507-e5a3cb9c992b1dcc125862aad0942800",
+                'queryType' => 0
+            ];
+
+            $params['sign'] = $this->getSignSort($app_secret, $params);//调用下面的方法按要求生成签名
+            $stockList = $this-> getCurl($header, $params);
+            print_r($stockList);
+            exit;
+	}
+
+	private function getSignSort($secret, $params) {
+	    ksort($params);
+	    $result = "";
+            if (count($params)) {
+	        foreach ($params as $key => $param) {
+	            $result .= $key . $param;
+	        }
+	    }
+	    return strtoupper(md5($secret . $result . $secret));
+        }
+
+	private function getCurl($header, $params) {
+	    $params = http_build_query((array)$params); 
+	    $ch = curl_init();
+	    curl_setopt($ch, CURLOPT_URL, $uri);
+	    curl_setopt($ch, CURLOPT_USERAGENT, 'Meilishuo Snake Connect'); 
+	    curl_setopt($ch, CURLOPT_RETURNTRANSFER, TRUE);
+	    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, FALSE); 
+	    curl_setopt($ch, CURLOPT_FOLLOWLOCATION, 1);
+	    curl_setopt($ch, CURLOPT_POST, TRUE); 
+	    curl_setopt($ch, CURLOPT_POSTFIELDS, $params);
+	    curl_setopt($ch, CURLOPT_TIMEOUT, 60);
+	    $response = curl_exec($ch);
+            $res = array(); 
+	    $res['httpcode'] = curl_getinfo($ch, CURLINFO_HTTP_CODE); 
+	    $res['content'] = json_decode($response, TRUE);
+	    return $res;
+	}
+}
+
+
+</pre>
