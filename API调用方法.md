@@ -268,7 +268,6 @@ public static string getSignature(IDictionary<string, string> parameters, string
 
 PHP代码调用示例：
 <pre>
-  xxx的地方需要替换参数
 class Demo {
        function stock_index(){
             $Api_list = $this->config->item('kaola’);
