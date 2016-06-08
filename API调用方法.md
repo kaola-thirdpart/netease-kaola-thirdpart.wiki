@@ -139,12 +139,11 @@ JAVA代码调用示例：
 <pre>
 xxx的地方需要替换参数
 	
-/// <summary>
-/// 根据参数和签名密钥回去签名值
-/// </summary>
-/// <param name="parameters">参数字典</param>
-/// <param name="secret">签名密钥</param>
-/// <returns>签名值（16进制、大写）</returns>
+
+// 根据参数和签名密钥回去签名值
+// <param name="parameters">参数字典</param>
+// <param name="secret">签名密钥</param>
+// <returns>签名值（16进制、大写）</returns>
 public static string getSignature(IDictionary<string, string> parameters, string secret)
 {
     // 先将参数以其参数名的字典序升序进行排序
@@ -182,10 +181,7 @@ public static string getSignature(IDictionary<string, string> parameters, string
     return result.ToString().ToUpper();
 }
 
-/// <summary>
-///  通过id获取商品信息
-/// </summary>
-/// <param name="id"></param>
+//  通过skuId获取商品信息
 public static GoodsInfo QueryGoodsInfoById(string id)
 {
     try
