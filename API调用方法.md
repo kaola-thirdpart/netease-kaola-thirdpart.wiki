@@ -287,7 +287,8 @@ class Demo {
                 'queryType' => 0
             ];
 
-            $params['sign'] = $this->getSignSort($app_secret, $params);//调用下面的方法按要求生成签名
+            //调用下面的方法按要求生成签名
+            $params['sign'] = $this->getSignSort($app_secret, $params);
             $stockList = $this-> getCurl($header, $params);
             print_r($stockList);
             exit;
