@@ -137,6 +137,133 @@ JAVA代码调用示例：
 
 .NET代码调用示例：
 <pre>
-  xxx的地方需要替换参数
+xxx的地方需要替换参数
+	
+/// <summary>
+/// 根据参数和签名密钥回去签名值
+/// </summary>
+/// <param name="parameters">参数字典</param>
+/// <param name="secret">签名密钥</param>
+/// <returns>签名值（16进制、大写）</returns>
+public static string getSignature(IDictionary<string, string> parameters, string secret)
+{
+    // 先将参数以其参数名的字典序升序进行排序
+    IDictionary<string, string> sortedParams = new SortedDictionary<string, string>(parameters);
+    IEnumerator<KeyValuePair<string, string>> iterator = sortedParams.GetEnumerator();
 
+    // 遍历排序后的字典，将所有参数按"key=value"格式拼接在一起
+    StringBuilder basestring = new StringBuilder(secret);
+    while (iterator.MoveNext())
+    {
+        string key = iterator.Current.Key;
+        string value = iterator.Current.Value;
+        //if (!string.IsNullOrEmpty(key) && !string.IsNullOrEmpty(value))
+        if (!string.IsNullOrEmpty(key))
+        {
+            basestring.Append(key).Append(value);
+        }
+    }
+    basestring.Append(secret);
+    // 使用MD5对待签名串求签
+    MD5 md5 = MD5.Create();
+    byte[] bytes = md5.ComputeHash(Encoding.UTF8.GetBytes(basestring.ToString()));
+
+    // 将MD5输出的二进制结果转换为小写的十六进制
+    StringBuilder result = new StringBuilder();
+    for (int i = 0; i < bytes.Length; i++)
+    {
+        string hex = = bytes[i].ToString("x");
+        if (hex.Length == 1)
+        {
+            result.Append("0");
+        }
+        result.Append(hex);
+    }
+    return result.ToString().ToUpper();
+}
+
+/// <summary>
+///  通过id获取商品信息
+/// </summary>
+/// <param name="id"></param>
+public static GoodsInfo QueryGoodsInfoById(string id)
+{
+    try
+    {
+        var url = baseServiceUrl + "queryGoodsInfoById";
+        Uri address = new Uri(url);
+        // Create the web request  
+        HttpWebRequest request = WebRequest.Create(address) as HttpWebRequest;
+        request.Method = "POST";
+        request.ContentType = "application/x-www-form-urlencoded";
+        String queryType = "0";
+        String timestamp = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+
+        StringBuilder data = new StringBuilder();
+        data.Append("channelId=" + channelId);
+        data.Append("&skuId=" + id);
+        data.Append("&queryType=" + queryType);
+        data.Append("&timestamp=" + timestamp);
+        data.Append("&v=" + v);
+        data.Append("&sign_method=" + sign_method);
+        data.Append("&app_key=" + app_key);
+
+        IDictionary<string, string> map = new Dictionary<string, string>();
+        map.Add("channelId", channelId);
+        map.Add("skuId", id);
+        map.Add("queryType", queryType);
+        map.Add("timestamp", timestamp);
+        map.Add("v", v);
+        map.Add("sign_method", sign_method);
+        map.Add("app_key", app_key);
+        string sign = getSignature(map, secretkey);
+        data.Append("&sign=" + HttpUtility.UrlEncode(sign));
+        byte[] byteData = UTF8Encoding.UTF8.GetBytes(data.ToString());
+        request.ContentLength = byteData.Length;
+        using (Stream postStream = request.GetRequestStream())
+        {
+            postStream.Write(byteData, 0, byteData.Length);
+        }
+
+        String strValue = ""; //strValue为http响应所返回的字符流
+        HttpWebResponse response;
+        try
+        {
+            //获得响应流
+            response = (HttpWebResponse)request.GetResponse();
+        }
+        catch (WebException ex)
+        {
+            response = ex.Response as HttpWebResponse;
+        }
+
+        Stream s = response.GetResponseStream();
+        StringBuilder str = new StringBuilder();
+        if (response.StatusCode == HttpStatusCode.OK)
+        {
+            Encoding encode = System.Text.Encoding.GetEncoding("utf-8");
+            StreamReader readStream = new StreamReader(s, encode);
+            Char[] read = new Char[256];
+            int count = readStream.Read(read, 0, 256);
+            while (count > 0)
+            {
+                str.Append(new String(read, 0, count));
+                count = readStream.Read(read, 0, 256);
+            }
+            s.Close();
+            readStream.Close();
+        }
+        string json = str.ToString();
+        var obj = JsonConvert.DeserializeObject<GoodsInfoById>(json);
+        if (obj.recCode == 200)
+            return obj.goodsInfo;
+        else
+            return null;
+    }
+    catch (Exception ex)
+    {
+        HC.BLL.ExceptionLog.Write(ex, null,null);
+        return null;
+    }
+}
 </pre>
