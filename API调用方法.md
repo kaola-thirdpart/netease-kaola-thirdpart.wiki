@@ -166,7 +166,7 @@ public static string getSignature(IDictionary<string, string> parameters, string
     // 使用MD5对待签名串求签
     MD5 md5 = MD5.Create();
     byte[] bytes = md5.ComputeHash(Encoding.UTF8.GetBytes(basestring.ToString()));
-
+    <<
     // 将MD5输出的二进制结果转换为小写的十六进制
     StringBuilder result = new StringBuilder();
     for (int i = 0; i < bytes.Length; i++)
