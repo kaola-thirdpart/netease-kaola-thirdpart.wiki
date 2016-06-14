@@ -6,12 +6,11 @@
 
 **权限申请：**
 申请测试环境和正式环境内容，每个渠道商申请自己的Appkey和AppSecret。  
-技术申请人：    <pre>
-  赵娟娟 hzzhaojuanjuan@corp.netease.com
-
+  <pre>
+技术申请人：赵娟娟 hzzhaojuanjuan@corp.netease.com
 如果不在，可以联系：
-  肖凡 hzxiaofan@corp.netease.com
-  赵龙 hzzhaolong@corp.netease.com
+           肖凡 hzxiaofan@corp.netease.com
+           赵龙 hzzhaolong@corp.netease.com
 </pre>
 
 **调用介绍：**
