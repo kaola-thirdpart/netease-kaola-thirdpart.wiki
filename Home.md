@@ -12,7 +12,7 @@
 4. 代下单代支付接口完成下单流程。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E4%BB%A3%E4%B8%8B%E5%8D%95%E4%BB%A3%E6%94%AF%E4%BB%98)   
 5. 使用查询订单状态接口查看订单情况，如是否支付成功，是否发货等信息。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)    
 
-   
+<br><br>   
 **接口版本变更历史：** [变更详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2)    
 **最近变更上线时间**：2016-04-18  
 
