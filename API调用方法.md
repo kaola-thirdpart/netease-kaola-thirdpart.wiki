@@ -7,7 +7,7 @@
 **权限申请：**
 申请测试环境和正式环境内容，每个渠道商申请自己的Appkey和AppSecret。  
   <pre>
-申请请注明是测是环境or正式环境，如需正式环境联系相关市场对接人，由对接人提出申请
+申请请注明是【测试环境】or【正式环境】，如需正式环境请联系相关市场对接人，由对接人提出申请
 技术申请人：赵娟娟 hzzhaojuanjuan@corp.netease.com
 如果不在，可以联系：赵龙 hzzhaolong@corp.netease.com  
 </pre>
