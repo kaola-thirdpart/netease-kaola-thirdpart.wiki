@@ -15,6 +15,6 @@
 <br><br>   
 **FAQ:**  [常见问题](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/FAQ)     
 **接口版本变更历史：** [变更详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2)    
-**最近变更上线时间**：2016-07-18  
+**最近变更上线时间**：2016-08-08 
 
 
