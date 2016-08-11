@@ -5,7 +5,7 @@
    [查看详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/API%E8%B0%83%E7%94%A8%E6%96%B9%E6%B3%95)     
 2. 同步商品： <pre>
    a) 获取商品skuid列表，查询自己渠道下所有的商品skuid列表。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E6%89%80%E6%9C%89%E5%95%86%E5%93%81SkuID%E6%9F%A5%E8%AF%A2)      
-   b). 根据每个skuid来查询商品信息。 [（单个sku查询接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E6%9F%A5%E8%AF%A2) [(批量sku查询接口详情)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/Home/_edit)      
+   b). 根据每个skuid来查询商品信息。 [（单个sku查询接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E6%9F%A5%E8%AF%A2) [(批量sku查询接口详情)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E6%89%B9%E9%87%8F%E6%9F%A5%E8%AF%A2)      
    c). 将获取到商品信息，存入渠道商自己的数据库。    </pre>    
 3. 订单确认接口，正式下单前预览一下订单的情况，主要包括拆单的信息。<br>
    下单前渠道商需要进行拆单操作，只能使用拆出的小订单来做同步操作。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%A1%AE%E8%AE%A4)   
