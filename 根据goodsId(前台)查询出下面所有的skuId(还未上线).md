@@ -12,14 +12,14 @@
 
 **请求参数：**    
 
-参数名称     | 参数类型 | 是否必须 | 描述              |  备注
-----        | ---     |----     | ----              |---- 
-goodsIds     | String    | 是      | 渠道商ID	    | 包含多个goodsId的json字符串   
-timestamp   | String  |	是      | 时间戳             |			
-v	    | String  |	是	| Api版本	    |
-sign_method | String  |	是	| 签名方法	    |
-app_key     | String  |	是	| 考拉分发的appKey   |	
-sign        | String  |	是      | 签名              |	
+参数名称     | 参数类型 | 是否必须 | 描述         |  备注
+----        | ---     |----     | ----         |---- 
+goodsIds     | String    | 是      | 渠道商ID   | 包含多个goodsId的json字符串   
+timestamp   | String  |	是      | 时间戳        |			
+v	    | String  |	是	| Api版本|
+sign_method | String  |	是	| 签名方法	|
+app_key     | String  |	是	| 考拉分发的appKey|	
+sign        | String  |	是      | 签名           |	
 
 **请求示例：**   
 正常传入参数即可。
@@ -28,8 +28,8 @@ sign        | String  |	是      | 签名              |
 <pre>
 {“recCode”： 200，“recMeg” :“同步成功”， “goodsInfo” : [
       {
-         "goodsId" : "1234"                                                    ------前台goodsId
-         "skuIds"  : ["1234-23213123","1234-4564564566"...]                    ------skuId数组
+         "goodsId" : "1234"                         --前台goodsId
+         "skuIds"  : ["1234-23213123","1234-4564564566"...]  --skuId数组
       },
       {
          "goodsId" : "5678"
