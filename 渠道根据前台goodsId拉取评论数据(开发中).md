@@ -30,9 +30,9 @@ sign        | String  |	是      | 签名           |
 <pre>
 {“recCode”： 200，“recMeg” :“同步成功”， “commentInfo” : [
       {
-         "name":"zhangsan",                                          ------用户昵称
-         "comment":"很好",                                           ------评论内容
-         "appendComment":"很好"                                      ------追评
+         "name":"zhangsan",            --用户昵称
+         "comment":"很好",             --评论内容
+         "appendComment":"很好"        --追评
       },
       {
          "name":"lisi",
