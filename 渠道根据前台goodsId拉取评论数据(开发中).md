@@ -28,7 +28,7 @@ sign        | String  |	是      | 签名           |
 
 **正常响应示例：**   
 <pre>
-{“recCode”： 200，“recMeg” :“同步成功”， “commentInfo” : [
+{“recCode”： 200，“recMsg” :“同步成功”， “commentInfo” : [
       {
          "name":"zhangsan",            --用户昵称
          "comment":"很好",             --评论内容
@@ -48,7 +48,7 @@ sign        | String  |	是      | 签名           |
 <pre>
 {
    “recCode”： -200，
-   “recMeg”:“查询失败”
+   “recMsg”:“查询失败”
 }
 </pre>
 
