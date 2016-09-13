@@ -13,7 +13,8 @@
 5. 使用查询订单状态接口查看订单情况，如是否支付成功，是否发货等信息。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)    
 
 <br><br>   
-**FAQ:**  [常见问题](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/FAQ)     
+**FAQ:**  [常见问题](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/FAQ)  
+**分销2.0 ** [订单确认（分销2.0）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%A1%AE%E8%AE%A4%EF%BC%88%E5%88%86%E9%94%802.0%EF%BC%89%E6%9C%AA%E4%B8%8A%E7%BA%BF) [代下单代支付（分销2.0）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E4%BB%A3%E4%B8%8B%E5%8D%95%E4%BB%A3%E6%94%AF%E4%BB%98%EF%BC%88%E5%88%86%E9%94%802.0%EF%BC%89%E6%9C%AA%E4%B8%8A%E7%BA%BF)
 **接口版本变更历史：** [变更详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2)    
 **最近变更上线时间**：2016-09-01 
 
