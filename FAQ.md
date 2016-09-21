@@ -1,5 +1,4 @@
-
-** sku和goodsid的概念
+##  sku和goodsid的概念
 
 A商品（goodsid=2344）有两个属性     颜色：红色、蓝色，尺码：S、M
 
