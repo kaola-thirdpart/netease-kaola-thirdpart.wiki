@@ -63,7 +63,7 @@ parameterMap |	TreeMap | url中的参数排序生成的treemap
 
 签名示例:  
 SecretKey : 3cf1a3ed8**** 
-parameterMap : {app_key=0dd1a2b****, sign=9DD99ADD3350131B6AAFC27ADA269310, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
+parameterMap : {app_key=0dd1a2b****, sign_method=md5, timestamp=2015-05-21 20:35:03, v=1.0}
 			
 **签名返回值：**   
 1）参数校验错误返回response code 403以及以下错误描述
