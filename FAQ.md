@@ -15,7 +15,7 @@ A商品（goodsid=2344）有两个属性     颜色：红色、蓝色，尺码�
     
      原因：   
       a) 实名信息不正确（可以在考拉我的实名认证里面测试验证下)
-         [地址](http://www.kaola.com/personal/authentication.html?zn=top)
+          [http://www.kaola.com/personal/authentication.html?zn=top]
       b) 户口正在迁移中  
       c) 实名是军人身份      
            
