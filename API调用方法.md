@@ -11,7 +11,7 @@
 测试环境请提供收件邮箱至赵娟娟 hzzhaojuanjuan@corp.netease.com
 如需正式环境请联系相关市场对接人，由对接人提出申请
 技术申请人：赵娟娟 hzzhaojuanjuan@corp.netease.com
-如果不在，可以联系：赵龙 hzzhaolong@corp.netease.com  
+如果不在，可以联系：司徒诚颢 situchenghao@corp.netease.com  
 </pre>
 
 **调用介绍：**
