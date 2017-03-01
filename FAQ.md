@@ -10,9 +10,9 @@ A商品（goodsid=2344）有两个属性     颜色：红色、蓝色，尺码�
 
 蓝色 M  sku：。。。
 
-**字段是否必填等问题请详细参阅接口字段说明（是否必填）   
+** 字段是否必填等问题请详细参阅接口字段说明（是否必填）   
  
-**下单时，对于身份信息的要求请参见[订单确认接口](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%A1%AE%E8%AE%A4%EF%BC%88%E5%88%86%E9%94%802.0%EF%BC%89)needVerifyLevel字段，以packlist内的各个包裹为单位，均有返回相应字段：
+** 下单时，对于身份信息的要求请参见[订单确认接口](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%A1%AE%E8%AE%A4%EF%BC%88%E5%88%86%E9%94%802.0%EF%BC%89)needVerifyLevel字段，以packlist内的各个包裹为单位，均有返回相应字段：
    =0,无需实名；=1，需真实姓名和证件号；=2，需真实姓名+证件号+证件正反照片  
 
 **1.下单提示：账户无法升级为二类账户，无权限下单，请确认实名信息是否正确**   
