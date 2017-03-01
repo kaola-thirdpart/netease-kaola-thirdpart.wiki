@@ -9,7 +9,9 @@
    c). 将获取到商品信息，存入渠道商自己的数据库。    </pre>    
 3. 订单确认接口，正式下单前预览一下订单的情况，主要包括拆单的信息（详见接口返回）<br>
    下单前渠道商需要进行拆单操作，只能使用拆出的小订单来做同步操作。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%A1%AE%E8%AE%A4%EF%BC%88%E5%88%86%E9%94%802.0%EF%BC%89) 
+
    如果对于该功能有疑问，请仔细分析返回的数据结构，packagelist内部是拆分后的各个包裹详情
+
   
 4. 代下单代支付接口完成下单流程。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E4%BB%A3%E4%B8%8B%E5%8D%95%E4%BB%A3%E6%94%AF%E4%BB%98%EF%BC%88%E5%88%86%E9%94%802.0%EF%BC%89)   
 5. 使用查询订单状态接口查看订单情况，如是否支付成功，是否发货等信息。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)    
