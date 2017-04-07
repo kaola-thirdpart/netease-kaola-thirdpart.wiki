@@ -1,5 +1,5 @@
 
-###温馨提示：请仔细阅读相关接口规范
+### 温馨提示：请仔细阅读相关接口规范
 **渠道商的技术对接流程：**  <br>   
 1. 先申请测试和正式环境的api对接参数如：Appkey、AppSecret、测试环境地址等。
    [查看详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/API%E8%B0%83%E7%94%A8%E6%96%B9%E6%B3%95)     
