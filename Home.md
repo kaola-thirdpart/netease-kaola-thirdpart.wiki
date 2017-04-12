@@ -16,7 +16,7 @@
       b) 先调用下单接口（锁定库存），再调用支付接口完成支付，中间间隔时间自行决定，<br>不超过20min即可,否则会以关单处理，释放库存。[(下单接口)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E4%B8%8B%E5%8D%95%E6%8E%A5%E5%8F%A3)[(支付接口)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3)   </pre>  
 5. 使用查询订单状态接口查看订单情况，如是否支付成功，是否发货等信息。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)    
 
-###### [对接代码示例](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/tree/master/test%E7%A4%BA%E4%BE%8B)
+###### 对接代码示例[查看](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/tree/master/test%E7%A4%BA%E4%BE%8B)
 
 https://github.com/kaola-thirdpart/netease-kaola-thirdpart/blob/master/doc/pic/%E7%B3%BB%E7%BB%9F%E5%AF%B9%E6%8E%A5%E6%B5%81%E7%A8%8B.png 
 
