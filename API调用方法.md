@@ -14,9 +14,8 @@
 如果不在，可以联系：司徒诚颢 situchenghao@corp.netease.com  
 </pre>
 <pre>
-测试环境地址：(当一个环境不能用的时候切换到另外一个，当两个都不能用的时候再给相关对接人反馈)   
+测试环境地址：   
 http://test1.thirdpart.kaolatest.netease.com/api/接口  
-http://inte.thirdpart.kaolatest.netease.com/api/接口  
 线上环境地址：  
 http://thirdpart.kaola.com/api/接口  
 </pre>
