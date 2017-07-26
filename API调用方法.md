@@ -5,7 +5,7 @@
 5. 签名Api使用说明
 
 **权限申请：**
-申请测试环境和正式环境内容，每个渠道商申请自己的Appkey和AppSecret。  
+申请测试环境和正式环境内容，每个渠道商申请自己的渠道i，Appkey和AppSecret。  
   <pre>
 申请请注明是【测试环境】or【正式环境】
 测试环境请提供收件邮箱至赵娟娟 hzzhaojuanjuan@corp.netease.com（邮件无固定格式）
