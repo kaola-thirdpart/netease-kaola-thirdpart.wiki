@@ -9,7 +9,7 @@
   <pre>
 申请请注明是【测试环境】or【正式环境】
 测试环境请提供收件邮箱至彭婍 pengqi@corp.netease.com（邮件无固定格式）
-如需正式环境请联系相关考拉市场对接人，由对接人提出申请
+如需正式环境请联系相关考拉市场对接人，由对接人提出申请（签约完成后需要开通urs映射和网易宝支付接口权限）
 技术申请人：彭婍 pengqi@corp.netease.com
 如果不在，可以联系：司徒诚颢 situchenghao@corp.netease.com  
 </pre>
