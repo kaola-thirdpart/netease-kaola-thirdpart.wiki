@@ -17,6 +17,7 @@
 5. 使用查询订单状态接口查看订单情况，如是否支付成功，是否发货等信息。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)  
 6. 订单取消接口（作用：已支付成功订单需要关闭）[(接口详情)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%8F%96%E6%B6%88%E8%AE%A2%E5%8D%95%E6%8E%A5%E5%8F%A3)  
 7. 订单关闭接口（作用：下单成功未支付订单需要关闭）[(接口详情)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%85%B3%E9%97%AD%E8%AE%A2%E5%8D%95%E6%8E%A5%E5%8F%A3)  
+8. 售后流程走线下，具体联系相应对接业务负责人
 
 
 #### 对接代码示例[查看](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/tree/master/test%E7%A4%BA%E4%BE%8B)
