@@ -15,7 +15,7 @@
 </pre>
 <pre>
 测试环境地址：   
-http://test1.thirdpart.kaolatest.netease.com/api/接口  
+http://thirdpart-test.kaola.com/api/接口  
 线上环境地址：  
 http://thirdpart.kaola.com/api/接口  
 </pre>
