@@ -8,7 +8,7 @@
 8.  FAQ
 
 **接口说明：**  
-渠道下所有商品id和对应的skuId查询，接口地址：queryAllGoodsIdAndSkuId
+渠道下所有商品id和对应的skuId查询，接口地址：queryAllGoodsIdAndSkuIdByPage
 
 **请求参数：**    
 
