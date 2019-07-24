@@ -4,7 +4,8 @@
 1. 先申请测试和正式环境的api对接参数如：sourceid（channelid）、Appkey、AppSecret、测试环境地址等。
    [查看详情](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/API%E8%B0%83%E7%94%A8%E6%96%B9%E6%B3%95)     
 2. 同步商品： <pre>
-   a) 获取商品skuid列表，查询自己渠道下所有的商品skuid列表。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E6%89%80%E6%9C%89%E5%95%86%E5%93%81SkuID%E6%9F%A5%E8%AF%A2)      
+   a) 获取商品skuid列表，查询自己渠道下所有的商品skuid列表。[（接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E6%89%80%E6%9C%89%E5%95%86%E5%93%81SkuID%E6%9F%A5%E8%AF%A2
+注：此接口会返回所有类型的商品，测试环境，要选取大贸商品，即商品详情查询接口里面，importType值为3，代表大贸商品)      
    b). 根据每个skuid来查询该sku信息。 [（单个sku查询接口详情）](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%8D%95%E4%B8%AA%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E6%9F%A5%E8%AF%A2) [(批量sku查询接口详情)](https://github.com/kaola-thirdpart/netease-kaola-thirdpart/wiki/%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85%E6%89%B9%E9%87%8F%E6%9F%A5%E8%AF%A2)      
    c). 将获取到sku信息，存入渠道商自己的数据库。    </pre>    
 3. 订单确认接口，正式下单前预览一下订单的情况，主要包括拆单的信息（详见接口返回）<br>
