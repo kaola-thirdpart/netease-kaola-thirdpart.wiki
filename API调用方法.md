@@ -10,8 +10,8 @@
 申请请注明是【测试环境】or【正式环境】
 【测试环境】请提供收件邮箱至王艳霞 wangyanxia@corp.netease.com 抄送对应的考拉业务对接人（运营或者市场）（邮件无固定格式,但要注明分销商自己的公司名称）
 如需【正式环境】请联系相关考拉市场对接人，由考拉运营提出申请（签约完成后需要开通urs映射和网易宝支付接口权限）
-技术申请人：王艳霞 wangyanxia@corp.netease.com
-如果不在，可以联系：邓远远 dengyuanyuan@corp.netease.com  
+技术申请人：王艳霞 wyx234351@alibaba-inc.com
+如果不在，可以联系：邓远远 dyy234554@alibaba-inc.com 
 </pre>
 <pre>
 测试环境地址：   
