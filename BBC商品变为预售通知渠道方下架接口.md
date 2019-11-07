@@ -36,18 +36,13 @@
 * java代码示例：
 
        `public static void main(String[] args) throws JSONException {
-		Pojo pojo = new Pojo();
-		pojo.setGoodsId(goodsId);
-		pojo.setChangeTypes(changeTypes);
-		pojo.setSkuId(skuId);
-		pojo.setChannel(channelId);
-		pojo.setUpdateTime(System.currentTimeMillis());
+		Set<Long> preSaleGoodsIds = new ArrayList<>();
 		
 		String secretKey = "渠道方的secretKey";
 		String callbackUrl = "渠道方回调Url";
 
 		//需要传送的info信息
-		String info = JSONObject.toJSONString(pojo);
+		String info = JSONObject.toJSONString(preSaleGoodsIds);
 		String sendInfo = secretKey+"info"+info+secretKey;
 		//根据sendInfo生成密钥
 		String sign = DigestUtils.md5Hex(sendInfo).toUpperCase();
